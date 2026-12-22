@@ -4,7 +4,7 @@ Offline Android app that builds one-off strength workouts from an exercise libra
 
 ## Tech stack
 - Kotlin, Jetpack Compose (Material 3), single-activity architecture
-- Room for local storage (from milestone 2); MVVM with ViewModels and Kotlin Flow
+- Room for local storage; MVVM with ViewModels and Kotlin Flow; Robolectric for database tests
 - kotlinx.serialization for the exercise library JSON and backups
 - Min SDK 26, target latest stable SDK. This is a standalone project: its versions in `gradle/libs.versions.toml` are chosen and updated on their own merits, never tied to any other project
 - Ask before adding any dependency not listed here
@@ -59,7 +59,23 @@ Offline Android app that builds one-off strength workouts from an exercise libra
 - Exercise `id`s are permanent: never rename or reuse one, even when the name changes. History should also store the exercise name, so removed exercises still show
 - Library fields: `kind` (strength, cardio, mobility = warm-up move, stretch, yoga), `primary`/`secondary` muscles, `equipment` (list of options, each a list needed together; empty = bodyweight), `measure` (weight_reps only when loaded with barbell, dumbbells or kettlebell; time for mobility, stretch and yoga), `perSide`, `hiit`, `warmup`, `level`, `mechanic`, `instructions`, `source`
 - Most exercises come from free-exercise-db (Unlicense, commit a304abf2, `source` = `free-exercise-db/<id>`), with names cleaned up and equipment tags corrected by hand; suspension, glute-band, yoga and a few other exercises were written for this app (`source` = null). That dataset also has images, for if the owner wants pictures later
+- Database (`data/db/BigMusolsDatabase`, schema v1 in `app/schemas/`): `equipment` (one row per `Equipment`: owned, `baseWeightLb` = empty bar or one dumbbell handle, `handles`) and `weights` (plates for barbell and dumbbells, bells for kettlebells; `count` is the total, not pairs). Room stores enums by Kotlin name, so `Equipment` constant names must never change
+- Schema changes: bump the version, add an `AutoMigration` (or a manual one), commit the new `app/schemas/*.json`, and add a migration test
+- One DAO and one repository per area: equipment (`EquipmentDao`/`EquipmentRepository`). Repositories save every change straight away
+- `EquipmentRepository.setup` seeds `EquipmentSetup.DEFAULT` (the owner's gear) on first read, and adds a not-owned row for any `Equipment` added to the app later
+- First launch: `AppSettings.setupDone` (SharedPreferences) is false, so the nav host starts on the equipment screen (`Routes.SETUP`) with a Done button; afterwards the screen opens from the gear icon on the exercise list (`Routes.EQUIPMENT`)
+- Weights are pounds as `Double`; show them with `formatLb` ("45", "2.5") and the `weight_lb` string; typed weights go through `parseWeight` (`WeightDialog`)
 - `ExerciseCatalogTest` checks the shipped JSON (unique ids, complete entries, enough exercises per muscle and for HIIT/warm-up/cool-down); run it after every edit to the library
 
 ## Progress
-- Milestone 1 built and tested (2026-12-22): project, library (246 exercises), browse and detail screens, 15 unit tests. Waiting for the owner to try it on their phone (the emulator here crashes in windowless mode)
+- Milestone 1 done (2026-12-22, commit d3e4215): project, library (246 exercises), browse and detail screens. The owner tried it in the emulator from Android Studio (the emulator crashes when Claude starts it windowless) and asked to drop "Logged as" from the exercise page
+- Milestone 2 done (2026-12-22): Room (schema v1), equipment screen (opens on first launch with a Done button; later from the gear icon on the exercise list), weights for barbell plates, dumbbell handles and plates, and kettlebells. The owner tried it in the emulator and is happy with it. They asked to drop the "My equipment" library filter (everything in the app suits their gear); workouts still use only owned equipment. 27 unit tests
+- If Android Studio says "Configuration is still incorrect" after build files change, it needs a Gradle sync (File → Sync Project with Gradle Files) before Run works
+
+## Next: milestone 3 (workout generator)
+Not started. Plan to propose to the owner before building:
+- A home screen to start a workout: focus (the nine above), length (default 30 min), format (supersets default, circuits, straight sets); HIIT stays a separate mode for milestone 6. It becomes the start screen after setup, with the exercise list and equipment reachable from it
+- Generator as plain Kotlin (no Android), fully unit-tested: filter the library to owned equipment (`Exercise.canDoWith`), pick strength exercises by the focus's muscle mix, compound lifts first, avoid repeats within a workout and lean away from recently done exercises (needs history from milestone 4/5, so design for it now), fit the count to the time budget (supersets: antagonist pairs, 3 rounds, 30 s rest after each pair)
+- Warm-up (about 5 min of `warmup` moves related to the focus) and cool-down (1-3 stretches or yoga poses, not tied to the focus, favouring areas not stretched recently)
+- Preview screen: swap one exercise or regenerate the whole workout
+- Still to settle with the owner: sets/reps shown per exercise (e.g. 3 × 8-12), and the open question above about logging dumbbell weight

@@ -2,6 +2,9 @@ package io.github.juliegaunt.bigmusols
 
 import android.content.Context
 import io.github.juliegaunt.bigmusols.data.catalog.ExerciseCatalog
+import io.github.juliegaunt.bigmusols.data.db.BigMusolsDatabase
+import io.github.juliegaunt.bigmusols.data.repository.EquipmentRepository
+import io.github.juliegaunt.bigmusols.data.settings.AppSettings
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Deferred
 import kotlinx.coroutines.Dispatchers
@@ -17,4 +20,8 @@ class AppContainer(context: Context) {
     val catalog: Deferred<ExerciseCatalog> = appScope.async(Dispatchers.IO) {
         ExerciseCatalog.load(context.applicationContext.assets)
     }
+
+    val database: BigMusolsDatabase = BigMusolsDatabase.build(context)
+    val settings = AppSettings(context)
+    val equipmentRepository = EquipmentRepository(database.equipmentDao())
 }

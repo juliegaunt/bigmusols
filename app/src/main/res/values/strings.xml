@@ -5,11 +5,20 @@
     <!-- Shared actions -->
     <string name="action_back">Back</string>
     <string name="action_clear">Clear</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_done">Done</string>
+    <string name="action_save">Save</string>
+    <string name="action_add">Add</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_increase">Add one</string>
+    <string name="action_decrease">Remove one</string>
+    <string name="action_remove">Remove</string>
 
     <!-- Exercise library -->
     <string name="library_title">Exercises</string>
     <string name="library_search">Search exercises</string>
     <string name="library_all_muscles">All muscles</string>
+    <string name="library_open_equipment">Your equipment</string>
     <plurals name="library_count">
         <item quantity="one">%d exercise</item>
         <item quantity="other">%d exercises</item>
@@ -63,9 +72,9 @@
     <string name="equipment_incline_bench">Incline bench</string>
     <string name="equipment_squat_stands">Squat stands</string>
     <string name="equipment_dumbbells">Dumbbells</string>
-    <string name="equipment_kettlebells">Kettlebell</string>
-    <string name="equipment_mini_bands">Glute band</string>
-    <string name="equipment_loop_bands">Long loop band</string>
+    <string name="equipment_kettlebells">Kettlebells</string>
+    <string name="equipment_mini_bands">Glute bands</string>
+    <string name="equipment_loop_bands">Long loop bands</string>
     <string name="equipment_pull_up_bar">Pull-up bar</string>
     <string name="equipment_suspension_trainer">Suspension straps</string>
     <string name="equipment_bodyweight">Bodyweight</string>
@@ -73,6 +82,35 @@
     <string name="equipment_join">%1$s + %2$s</string>
     <!-- Joins alternative equipment, e.g. "Dumbbells or Kettlebell". -->
     <string name="equipment_or">%1$s or %2$s</string>
+
+    <!-- Equipment screen -->
+    <string name="equipment_title">Your equipment</string>
+    <string name="equipment_intro">Switch on everything you own. Workouts will only use this equipment. You can change it any time from the exercise list.</string>
+    <string name="equipment_about_barbell">The bar and its weight plates</string>
+    <string name="equipment_about_bench">A flat weight bench</string>
+    <string name="equipment_about_incline_bench">The bench\'s back rest raises to an incline</string>
+    <string name="equipment_about_squat_stands">Uprights that hold the bar at shoulder height for squats</string>
+    <string name="equipment_about_dumbbells">Adjustable dumbbells: handles and plates</string>
+    <string name="equipment_about_kettlebells">One or more kettlebells</string>
+    <string name="equipment_about_mini_bands">Short loop bands worn around the legs</string>
+    <string name="equipment_about_loop_bands">Long bands, such as pull-up assistance bands</string>
+    <string name="equipment_about_pull_up_bar">For pull-ups, chin-ups and hanging leg raises</string>
+    <string name="equipment_about_suspension_trainer">RX or TRX-style straps</string>
+    <string name="equipment_bar_weight">Bar weight</string>
+    <string name="equipment_plates">Plates</string>
+    <string name="equipment_no_plates">No plates yet</string>
+    <string name="equipment_add_plate">Add a plate size</string>
+    <string name="equipment_handles">Handles</string>
+    <string name="equipment_handle_weight">Handle weight</string>
+    <string name="equipment_add_kettlebell">Add a kettlebell</string>
+    <string name="equipment_no_kettlebells">No kettlebells yet</string>
+    <!-- A weight in pounds, e.g. "45 lb". -->
+    <string name="weight_lb">%s lb</string>
+    <string name="weight_unit_lb">lb</string>
+    <string name="weight_error_empty">Enter a weight</string>
+    <string name="weight_error_too_heavy">That\'s more than 1000 lb</string>
+    <string name="weight_error_zero">Enter a weight above 0</string>
+    <string name="weight_error_duplicate">You already have that weight</string>
 
     <!-- Exercise details -->
     <string name="detail_each_side">Each side</string>

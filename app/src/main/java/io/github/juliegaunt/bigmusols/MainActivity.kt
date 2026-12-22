@@ -11,9 +11,10 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
+        val firstLaunch = !(application as BigMusolsApp).container.settings.setupDone
         setContent {
             BigMusolsTheme {
-                BigMusolsNavHost()
+                BigMusolsNavHost(firstLaunch = firstLaunch)
             }
         }
     }
