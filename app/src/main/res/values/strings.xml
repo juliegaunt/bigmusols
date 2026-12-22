@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BigMUSOLS</string>
+
+    <!-- Shared actions -->
+    <string name="action_back">Back</string>
+    <string name="action_clear">Clear</string>
+
+    <!-- Exercise library -->
+    <string name="library_title">Exercises</string>
+    <string name="library_search">Search exercises</string>
+    <string name="library_all_muscles">All muscles</string>
+    <plurals name="library_count">
+        <item quantity="one">%d exercise</item>
+        <item quantity="other">%d exercises</item>
+    </plurals>
+    <string name="library_empty">No exercises match. Try clearing a filter.</string>
+    <string name="library_loading">Loading exercises…</string>
+
+    <!-- Library groups (filter chips) -->
+    <string name="group_strength">Strength</string>
+    <string name="group_cardio">Cardio</string>
+    <string name="group_hiit">HIIT</string>
+    <string name="group_warmup">Warm-up</string>
+    <string name="group_stretch">Stretch</string>
+    <string name="group_yoga">Yoga</string>
+
+    <!-- Exercise kinds -->
+    <string name="kind_strength">Strength</string>
+    <string name="kind_cardio">Cardio</string>
+    <string name="kind_mobility">Warm-up move</string>
+    <string name="kind_stretch">Stretch</string>
+    <string name="kind_yoga">Yoga</string>
+
+    <!-- Levels -->
+    <string name="level_beginner">Beginner</string>
+    <string name="level_intermediate">Intermediate</string>
+    <string name="level_expert">Expert</string>
+
+    <!-- Mechanics -->
+    <string name="mechanic_compound">Compound</string>
+    <string name="mechanic_isolation">Isolation</string>
+
+    <!-- Muscles -->
+    <string name="muscle_chest">Chest</string>
+    <string name="muscle_upper_back">Upper back</string>
+    <string name="muscle_lats">Lats</string>
+    <string name="muscle_lower_back">Lower back</string>
+    <string name="muscle_shoulders">Shoulders</string>
+    <string name="muscle_biceps">Biceps</string>
+    <string name="muscle_triceps">Triceps</string>
+    <string name="muscle_forearms">Forearms</string>
+    <string name="muscle_core">Core</string>
+    <string name="muscle_quads">Quads</string>
+    <string name="muscle_hamstrings">Hamstrings</string>
+    <string name="muscle_glutes">Glutes</string>
+    <string name="muscle_adductors">Inner thighs</string>
+    <string name="muscle_calves">Calves</string>
+
+    <!-- Equipment -->
+    <string name="equipment_barbell">Barbell</string>
+    <string name="equipment_bench">Bench</string>
+    <string name="equipment_incline_bench">Incline bench</string>
+    <string name="equipment_squat_stands">Squat stands</string>
+    <string name="equipment_dumbbells">Dumbbells</string>
+    <string name="equipment_kettlebells">Kettlebell</string>
+    <string name="equipment_mini_bands">Glute band</string>
+    <string name="equipment_loop_bands">Long loop band</string>
+    <string name="equipment_pull_up_bar">Pull-up bar</string>
+    <string name="equipment_suspension_trainer">Suspension straps</string>
+    <string name="equipment_bodyweight">Bodyweight</string>
+    <!-- Joins the equipment needed together, e.g. "Barbell + Bench". -->
+    <string name="equipment_join">%1$s + %2$s</string>
+    <!-- Joins alternative equipment, e.g. "Dumbbells or Kettlebell". -->
+    <string name="equipment_or">%1$s or %2$s</string>
+
+    <!-- Exercise details -->
+    <string name="detail_each_side">Each side</string>
+    <string name="detail_hiit">HIIT</string>
+    <string name="detail_warmup">Warm-up</string>
+    <string name="detail_muscles">Muscles</string>
+    <string name="detail_main_muscles">Main: %s</string>
+    <string name="detail_other_muscles">Also works: %s</string>
+    <string name="detail_equipment">Equipment</string>
+    <string name="detail_how_to">How to do it</string>
+    <string name="detail_source_fedb">From free-exercise-db (public domain).</string>
+    <string name="detail_not_found">This exercise isn\'t in the library.</string>
+</resources>

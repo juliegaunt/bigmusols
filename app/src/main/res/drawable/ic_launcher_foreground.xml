@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App icon: a dumbbell, tilted 45 degrees and kept inside the 66dp safe zone of the 108dp canvas. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="-45">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M37.5,51 h33.0 a1.5,1.5 0 0 1 1.5,1.5 v3.0 a1.5,1.5 0 0 1 -1.5,1.5 h-33.0 a1.5,1.5 0 0 1 -1.5,-1.5 v-3.0 a1.5,1.5 0 0 1 1.5,-1.5 z M35.5,37 h3.0 a2.5,2.5 0 0 1 2.5,2.5 v29.0 a2.5,2.5 0 0 1 -2.5,2.5 h-3.0 a2.5,2.5 0 0 1 -2.5,-2.5 v-29.0 a2.5,2.5 0 0 1 2.5,-2.5 z M69.5,37 h3.0 a2.5,2.5 0 0 1 2.5,2.5 v29.0 a2.5,2.5 0 0 1 -2.5,2.5 h-3.0 a2.5,2.5 0 0 1 -2.5,-2.5 v-29.0 a2.5,2.5 0 0 1 2.5,-2.5 z M28,43 h2 a2,2 0 0 1 2,2 v18 a2,2 0 0 1 -2,2 h-2 a2,2 0 0 1 -2,-2 v-18 a2,2 0 0 1 2,-2 z M78,43 h2 a2,2 0 0 1 2,2 v18 a2,2 0 0 1 -2,2 h-2 a2,2 0 0 1 -2,-2 v-18 a2,2 0 0 1 2,-2 z" />
+    </group>
+</vector>
