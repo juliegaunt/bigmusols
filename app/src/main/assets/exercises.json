@@ -29,6 +29,7 @@
    "id": "alternating-dumbbell-curl",
    "name": "Alternating Dumbbell Curl",
    "kind": "strength",
+   "pattern": "curl",
    "primary": [
     "biceps"
    ],
@@ -105,6 +106,7 @@
    "id": "arnold-press",
    "name": "Arnold Press",
    "kind": "strength",
+   "pattern": "vertical_press",
    "primary": [
     "shoulders"
    ],
@@ -136,6 +138,7 @@
    "id": "band-assisted-pull-up",
    "name": "Band Assisted Pull-Up",
    "kind": "strength",
+   "pattern": "vertical_pull",
    "primary": [
     "lats"
    ],
@@ -168,6 +171,7 @@
    "id": "band-pull-apart",
    "name": "Band Pull Apart",
    "kind": "strength",
+   "pattern": "upper_back_isolation",
    "primary": [
     "upper_back",
     "shoulders"
@@ -196,6 +200,7 @@
    "id": "band-reverse-fly",
    "name": "Band Reverse Fly",
    "kind": "strength",
+   "pattern": "upper_back_isolation",
    "primary": [
     "upper_back",
     "shoulders"
@@ -228,6 +233,7 @@
    "id": "banded-clamshell",
    "name": "Banded Clamshell",
    "kind": "strength",
+   "pattern": "glute_isolation",
    "primary": [
     "glutes"
    ],
@@ -254,6 +260,7 @@
    "id": "banded-donkey-kick",
    "name": "Banded Donkey Kick",
    "kind": "strength",
+   "pattern": "glute_isolation",
    "primary": [
     "glutes"
    ],
@@ -282,6 +289,7 @@
    "id": "banded-fire-hydrant",
    "name": "Banded Fire Hydrant",
    "kind": "strength",
+   "pattern": "glute_isolation",
    "primary": [
     "glutes"
    ],
@@ -308,6 +316,7 @@
    "id": "banded-glute-bridge",
    "name": "Banded Glute Bridge",
    "kind": "strength",
+   "pattern": "bridge",
    "primary": [
     "glutes"
    ],
@@ -336,6 +345,7 @@
    "id": "banded-lateral-walk",
    "name": "Banded Lateral Walk",
    "kind": "strength",
+   "pattern": "glute_isolation",
    "primary": [
     "glutes"
    ],
@@ -364,6 +374,7 @@
    "id": "banded-squat",
    "name": "Banded Squat",
    "kind": "strength",
+   "pattern": "squat",
    "primary": [
     "quads",
     "glutes"
@@ -391,6 +402,7 @@
    "id": "barbell-back-squat",
    "name": "Barbell Back Squat",
    "kind": "strength",
+   "pattern": "squat",
    "primary": [
     "quads"
    ],
@@ -424,6 +436,7 @@
    "id": "barbell-bench-press",
    "name": "Barbell Bench Press",
    "kind": "strength",
+   "pattern": "horizontal_press",
    "primary": [
     "chest"
    ],
@@ -456,6 +469,7 @@
    "id": "barbell-bent-over-row",
    "name": "Barbell Bent-Over Row",
    "kind": "strength",
+   "pattern": "row",
    "primary": [
     "upper_back"
    ],
@@ -487,6 +501,7 @@
    "id": "barbell-curl",
    "name": "Barbell Curl",
    "kind": "strength",
+   "pattern": "curl",
    "primary": [
     "biceps"
    ],
@@ -517,6 +532,7 @@
    "id": "barbell-deadlift",
    "name": "Barbell Deadlift",
    "kind": "strength",
+   "pattern": "hinge",
    "primary": [
     "hamstrings",
     "glutes"
@@ -550,6 +566,7 @@
    "id": "barbell-drag-curl",
    "name": "Barbell Drag Curl",
    "kind": "strength",
+   "pattern": "curl",
    "primary": [
     "biceps"
    ],
@@ -579,6 +596,7 @@
    "id": "barbell-front-squat",
    "name": "Barbell Front Squat",
    "kind": "strength",
+   "pattern": "squat",
    "primary": [
     "quads"
    ],
@@ -612,6 +630,7 @@
    "id": "barbell-glute-bridge",
    "name": "Barbell Glute Bridge",
    "kind": "strength",
+   "pattern": "bridge",
    "primary": [
     "glutes"
    ],
@@ -640,6 +659,7 @@
    "id": "barbell-good-morning",
    "name": "Barbell Good Morning",
    "kind": "strength",
+   "pattern": "hinge",
    "primary": [
     "hamstrings"
    ],
@@ -671,6 +691,7 @@
    "id": "barbell-hack-squat",
    "name": "Barbell Hack Squat",
    "kind": "strength",
+   "pattern": "squat",
    "primary": [
     "quads"
    ],
@@ -702,6 +723,7 @@
    "id": "barbell-hip-thrust",
    "name": "Barbell Hip Thrust",
    "kind": "strength",
+   "pattern": "bridge",
    "primary": [
     "glutes"
    ],
@@ -731,6 +753,7 @@
    "id": "barbell-lunge",
    "name": "Barbell Lunge",
    "kind": "strength",
+   "pattern": "lunge",
    "primary": [
     "quads"
    ],
@@ -764,6 +787,7 @@
    "id": "barbell-overhead-press",
    "name": "Barbell Overhead Press",
    "kind": "strength",
+   "pattern": "vertical_press",
    "primary": [
     "shoulders"
    ],
@@ -795,6 +819,7 @@
    "id": "barbell-overhead-squat",
    "name": "Barbell Overhead Squat",
    "kind": "strength",
+   "pattern": "squat",
    "primary": [
     "quads"
    ],
@@ -832,6 +857,7 @@
    "id": "barbell-push-press",
    "name": "Barbell Push Press",
    "kind": "strength",
+   "pattern": "vertical_press",
    "primary": [
     "shoulders"
    ],
@@ -862,6 +888,7 @@
    "id": "barbell-rear-delt-row",
    "name": "Barbell Rear Delt Row",
    "kind": "strength",
+   "pattern": "row",
    "primary": [
     "upper_back",
     "shoulders"
@@ -894,6 +921,7 @@
    "id": "barbell-rollout-kneeling",
    "name": "Barbell Rollout (Kneeling)",
    "kind": "strength",
+   "pattern": "core_stability",
    "primary": [
     "core"
    ],
@@ -924,6 +952,7 @@
    "id": "barbell-romanian-deadlift",
    "name": "Barbell Romanian Deadlift",
    "kind": "strength",
+   "pattern": "hinge",
    "primary": [
     "hamstrings"
    ],
@@ -955,6 +984,7 @@
    "id": "barbell-shrug",
    "name": "Barbell Shrug",
    "kind": "strength",
+   "pattern": "shrug",
    "primary": [
     "upper_back"
    ],
@@ -982,6 +1012,7 @@
    "id": "barbell-skull-crusher",
    "name": "Barbell Skull Crusher",
    "kind": "strength",
+   "pattern": "triceps_extension",
    "primary": [
     "triceps"
    ],
@@ -1011,6 +1042,7 @@
    "id": "barbell-step-up",
    "name": "Barbell Step-Up",
    "kind": "strength",
+   "pattern": "lunge",
    "primary": [
     "quads"
    ],
@@ -1044,6 +1076,7 @@
    "id": "barbell-upright-row",
    "name": "Barbell Upright Row",
    "kind": "strength",
+   "pattern": "shoulder_raise",
    "primary": [
     "shoulders",
     "upper_back"
@@ -1072,6 +1105,7 @@
    "id": "barbell-wrist-curl",
    "name": "Barbell Wrist Curl",
    "kind": "strength",
+   "pattern": "wrist",
    "primary": [
     "forearms"
    ],
@@ -1103,6 +1137,7 @@
    "id": "bench-dip",
    "name": "Bench Dip",
    "kind": "strength",
+   "pattern": "triceps_extension",
    "primary": [
     "triceps"
    ],
@@ -1133,6 +1168,7 @@
    "id": "bench-leg-raise",
    "name": "Bench Leg Raise",
    "kind": "strength",
+   "pattern": "core_flexion",
    "primary": [
     "core"
    ],
@@ -1160,6 +1196,7 @@
    "id": "bent-arm-barbell-pullover",
    "name": "Bent-Arm Barbell Pullover",
    "kind": "strength",
+   "pattern": "pullover",
    "primary": [
     "lats"
    ],
@@ -1192,6 +1229,7 @@
    "id": "bent-over-reverse-fly",
    "name": "Bent-Over Reverse Fly",
    "kind": "strength",
+   "pattern": "upper_back_isolation",
    "primary": [
     "upper_back",
     "shoulders"
@@ -1222,6 +1260,7 @@
    "id": "bicycle-crunch",
    "name": "Bicycle Crunch",
    "kind": "strength",
+   "pattern": "core_flexion",
    "primary": [
     "core"
    ],
@@ -1247,6 +1286,7 @@
    "id": "bird-dog",
    "name": "Bird Dog",
    "kind": "strength",
+   "pattern": "core_stability",
    "primary": [
     "core",
     "lower_back"
@@ -1298,6 +1338,7 @@
    "id": "bodyweight-squat",
    "name": "Bodyweight Squat",
    "kind": "strength",
+   "pattern": "squat",
    "primary": [
     "quads"
    ],
@@ -1323,6 +1364,7 @@
    "id": "bodyweight-walking-lunge",
    "name": "Bodyweight Walking Lunge",
    "kind": "strength",
+   "pattern": "lunge",
    "primary": [
     "quads"
    ],
@@ -1350,6 +1392,7 @@
    "id": "burpee",
    "name": "Burpee",
    "kind": "cardio",
+   "pattern": "cardio",
    "primary": [
     "quads",
     "chest"
@@ -1376,6 +1419,7 @@
    "id": "butt-kicks",
    "name": "Butt Kicks",
    "kind": "cardio",
+   "pattern": "cardio",
    "primary": [
     "hamstrings"
    ],
@@ -1450,6 +1494,7 @@
    "id": "chest-supported-dumbbell-row",
    "name": "Chest-Supported Dumbbell Row",
    "kind": "strength",
+   "pattern": "row",
    "primary": [
     "upper_back"
    ],
@@ -1509,6 +1554,7 @@
    "id": "chin-up",
    "name": "Chin-Up",
    "kind": "strength",
+   "pattern": "vertical_pull",
    "primary": [
     "lats"
    ],
@@ -1541,6 +1587,7 @@
    "id": "clean-and-jerk",
    "name": "Clean and Jerk",
    "kind": "strength",
+   "pattern": "olympic",
    "primary": [
     "shoulders",
     "quads"
@@ -1578,6 +1625,7 @@
    "id": "clock-push-up",
    "name": "Clock Push-Up",
    "kind": "strength",
+   "pattern": "horizontal_press",
    "primary": [
     "chest"
    ],
@@ -1606,6 +1654,7 @@
    "id": "close-grip-barbell-bench-press",
    "name": "Close-Grip Barbell Bench Press",
    "kind": "strength",
+   "pattern": "triceps_press",
    "primary": [
     "triceps"
    ],
@@ -1638,6 +1687,7 @@
    "id": "close-grip-dumbbell-press",
    "name": "Close-Grip Dumbbell Press",
    "kind": "strength",
+   "pattern": "triceps_press",
    "primary": [
     "triceps"
    ],
@@ -1669,6 +1719,7 @@
    "id": "close-grip-push-up",
    "name": "Close-Grip Push-Up",
    "kind": "strength",
+   "pattern": "triceps_press",
    "primary": [
     "triceps"
    ],
@@ -1720,6 +1771,7 @@
    "id": "concentration-curl",
    "name": "Concentration Curl",
    "kind": "strength",
+   "pattern": "curl",
    "primary": [
     "biceps"
    ],
@@ -1776,6 +1828,7 @@
    "id": "cross-body-hammer-curl",
    "name": "Cross Body Hammer Curl",
    "kind": "strength",
+   "pattern": "curl",
    "primary": [
     "biceps"
    ],
@@ -1805,6 +1858,7 @@
    "id": "cross-body-crunch",
    "name": "Cross-Body Crunch",
    "kind": "strength",
+   "pattern": "core_flexion",
    "primary": [
     "core"
    ],
@@ -1849,6 +1903,7 @@
    "id": "crunch",
    "name": "Crunch",
    "kind": "strength",
+   "pattern": "core_flexion",
    "primary": [
     "core"
    ],
@@ -1874,6 +1929,7 @@
    "id": "cuban-press",
    "name": "Cuban Press",
    "kind": "strength",
+   "pattern": "shoulder_raise",
    "primary": [
     "shoulders"
    ],
@@ -1904,6 +1960,7 @@
    "id": "dead-bug",
    "name": "Dead Bug",
    "kind": "strength",
+   "pattern": "core_stability",
    "primary": [
     "core"
    ],
@@ -1930,6 +1987,7 @@
    "id": "decline-push-up",
    "name": "Decline Push-Up",
    "kind": "strength",
+   "pattern": "horizontal_press",
    "primary": [
     "chest"
    ],
@@ -1983,6 +2041,7 @@
    "id": "dumbbell-bench-press",
    "name": "Dumbbell Bench Press",
    "kind": "strength",
+   "pattern": "horizontal_press",
    "primary": [
     "chest"
    ],
@@ -2015,6 +2074,7 @@
    "id": "dumbbell-bench-press-with-neutral-grip",
    "name": "Dumbbell Bench Press with Neutral Grip",
    "kind": "strength",
+   "pattern": "horizontal_press",
    "primary": [
     "chest"
    ],
@@ -2046,6 +2106,7 @@
    "id": "dumbbell-bent-over-row",
    "name": "Dumbbell Bent-Over Row",
    "kind": "strength",
+   "pattern": "row",
    "primary": [
     "upper_back"
    ],
@@ -2077,6 +2138,7 @@
    "id": "dumbbell-biceps-curl",
    "name": "Dumbbell Biceps Curl",
    "kind": "strength",
+   "pattern": "curl",
    "primary": [
     "biceps"
    ],
@@ -2106,6 +2168,7 @@
    "id": "dumbbell-bulgarian-split-squat",
    "name": "Dumbbell Bulgarian Split Squat",
    "kind": "strength",
+   "pattern": "lunge",
    "primary": [
     "quads",
     "glutes"
@@ -2137,6 +2200,7 @@
    "id": "dumbbell-clean",
    "name": "Dumbbell Clean",
    "kind": "strength",
+   "pattern": "olympic",
    "primary": [
     "hamstrings",
     "glutes"
@@ -2170,6 +2234,7 @@
    "id": "dumbbell-floor-press",
    "name": "Dumbbell Floor Press",
    "kind": "strength",
+   "pattern": "horizontal_press",
    "primary": [
     "chest"
    ],
@@ -2199,6 +2264,7 @@
    "id": "dumbbell-fly",
    "name": "Dumbbell Fly",
    "kind": "strength",
+   "pattern": "chest_fly",
    "primary": [
     "chest"
    ],
@@ -2228,6 +2294,7 @@
    "id": "dumbbell-front-raise",
    "name": "Dumbbell Front Raise",
    "kind": "strength",
+   "pattern": "shoulder_raise",
    "primary": [
     "shoulders"
    ],
@@ -2255,6 +2322,7 @@
    "id": "dumbbell-lateral-raise",
    "name": "Dumbbell Lateral Raise",
    "kind": "strength",
+   "pattern": "shoulder_raise",
    "primary": [
     "shoulders"
    ],
@@ -2282,6 +2350,7 @@
    "id": "dumbbell-one-arm-shoulder-press",
    "name": "Dumbbell One-Arm Shoulder Press",
    "kind": "strength",
+   "pattern": "vertical_press",
    "primary": [
     "shoulders"
    ],
@@ -2313,6 +2382,7 @@
    "id": "dumbbell-renegade-row",
    "name": "Dumbbell Renegade Row",
    "kind": "strength",
+   "pattern": "row",
    "primary": [
     "upper_back",
     "core"
@@ -2344,6 +2414,7 @@
    "id": "dumbbell-reverse-lunge",
    "name": "Dumbbell Reverse Lunge",
    "kind": "strength",
+   "pattern": "lunge",
    "primary": [
     "quads"
    ],
@@ -2375,6 +2446,7 @@
    "id": "dumbbell-reverse-wrist-curl",
    "name": "Dumbbell Reverse Wrist Curl",
    "kind": "strength",
+   "pattern": "wrist",
    "primary": [
     "forearms"
    ],
@@ -2406,6 +2478,7 @@
    "id": "dumbbell-romanian-deadlift",
    "name": "Dumbbell Romanian Deadlift",
    "kind": "strength",
+   "pattern": "hinge",
    "primary": [
     "hamstrings"
    ],
@@ -2437,6 +2510,7 @@
    "id": "dumbbell-scaption",
    "name": "Dumbbell Scaption",
    "kind": "strength",
+   "pattern": "shoulder_raise",
    "primary": [
     "shoulders"
    ],
@@ -2465,6 +2539,7 @@
    "id": "dumbbell-shrug",
    "name": "Dumbbell Shrug",
    "kind": "strength",
+   "pattern": "shrug",
    "primary": [
     "upper_back"
    ],
@@ -2492,6 +2567,7 @@
    "id": "dumbbell-side-bend",
    "name": "Dumbbell Side Bend",
    "kind": "strength",
+   "pattern": "core_rotation",
    "primary": [
     "core"
    ],
@@ -2519,6 +2595,7 @@
    "id": "dumbbell-snatch",
    "name": "Dumbbell Snatch",
    "kind": "strength",
+   "pattern": "olympic",
    "primary": [
     "shoulders",
     "glutes"
@@ -2551,6 +2628,7 @@
    "id": "dumbbell-split-squat",
    "name": "Dumbbell Split Squat",
    "kind": "strength",
+   "pattern": "lunge",
    "primary": [
     "quads"
    ],
@@ -2581,6 +2659,7 @@
    "id": "dumbbell-squat",
    "name": "Dumbbell Squat",
    "kind": "strength",
+   "pattern": "squat",
    "primary": [
     "quads"
    ],
@@ -2614,6 +2693,7 @@
    "id": "dumbbell-step-up",
    "name": "Dumbbell Step-Up",
    "kind": "strength",
+   "pattern": "lunge",
    "primary": [
     "quads"
    ],
@@ -2646,6 +2726,7 @@
    "id": "dumbbell-thruster",
    "name": "Dumbbell Thruster",
    "kind": "strength",
+   "pattern": "squat",
    "primary": [
     "quads",
     "shoulders"
@@ -2678,6 +2759,7 @@
    "id": "dumbbell-triceps-kickback",
    "name": "Dumbbell Triceps Kickback",
    "kind": "strength",
+   "pattern": "triceps_extension",
    "primary": [
     "triceps"
    ],
@@ -2705,6 +2787,7 @@
    "id": "dumbbell-upright-row",
    "name": "Dumbbell Upright Row",
    "kind": "strength",
+   "pattern": "shoulder_raise",
    "primary": [
     "shoulders",
     "upper_back"
@@ -2735,6 +2818,7 @@
    "id": "dumbbell-walking-lunge",
    "name": "Dumbbell Walking Lunge",
    "kind": "strength",
+   "pattern": "lunge",
    "primary": [
     "quads"
    ],
@@ -2863,6 +2947,7 @@
    "id": "fast-skipping",
    "name": "Fast Skipping",
    "kind": "cardio",
+   "pattern": "cardio",
    "primary": [
     "quads"
    ],
@@ -2890,6 +2975,7 @@
    "id": "flutter-kicks",
    "name": "Flutter Kicks",
    "kind": "strength",
+   "pattern": "core_flexion",
    "primary": [
     "core"
    ],
@@ -2916,6 +3002,7 @@
    "id": "frog-hops",
    "name": "Frog Hops",
    "kind": "cardio",
+   "pattern": "cardio",
    "primary": [
     "quads"
    ],
@@ -2988,6 +3075,7 @@
    "id": "glute-bridge",
    "name": "Glute Bridge",
    "kind": "strength",
+   "pattern": "bridge",
    "primary": [
     "glutes"
    ],
@@ -3012,6 +3100,7 @@
    "id": "glute-kickback",
    "name": "Glute Kickback",
    "kind": "strength",
+   "pattern": "glute_isolation",
    "primary": [
     "glutes"
    ],
@@ -3037,6 +3126,7 @@
    "id": "goblet-squat",
    "name": "Goblet Squat",
    "kind": "strength",
+   "pattern": "squat",
    "primary": [
     "quads"
    ],
@@ -3118,6 +3208,7 @@
    "id": "hammer-curl",
    "name": "Hammer Curl",
    "kind": "strength",
+   "pattern": "curl",
    "primary": [
     "biceps"
    ],
@@ -3146,6 +3237,7 @@
    "id": "handstand-push-up",
    "name": "Handstand Push-Up",
    "kind": "strength",
+   "pattern": "vertical_press",
    "primary": [
     "shoulders"
    ],
@@ -3154,6 +3246,10 @@
    ],
    "equipment": [],
    "measure": "reps",
+   "reps": [
+    5,
+    8
+   ],
    "mechanic": "compound",
    "level": "expert",
    "perSide": false,
@@ -3172,6 +3268,7 @@
    "id": "hang-clean",
    "name": "Hang Clean",
    "kind": "strength",
+   "pattern": "olympic",
    "primary": [
     "hamstrings",
     "glutes"
@@ -3203,6 +3300,7 @@
    "id": "hang-snatch",
    "name": "Hang Snatch",
    "kind": "strength",
+   "pattern": "olympic",
    "primary": [
     "hamstrings",
     "glutes"
@@ -3235,6 +3333,7 @@
    "id": "hanging-leg-raise",
    "name": "Hanging Leg Raise",
    "kind": "strength",
+   "pattern": "core_flexion",
    "primary": [
     "core"
    ],
@@ -3287,6 +3386,7 @@
    "id": "high-knees",
    "name": "High Knees",
    "kind": "cardio",
+   "pattern": "cardio",
    "primary": [
     "quads"
    ],
@@ -3336,6 +3436,7 @@
    "id": "hollow-body-hold",
    "name": "Hollow Body Hold",
    "kind": "strength",
+   "pattern": "core_stability",
    "primary": [
     "core"
    ],
@@ -3385,6 +3486,7 @@
    "id": "incline-barbell-bench-press",
    "name": "Incline Barbell Bench Press",
    "kind": "strength",
+   "pattern": "horizontal_press",
    "primary": [
     "chest"
    ],
@@ -3418,6 +3520,7 @@
    "id": "incline-dumbbell-curl",
    "name": "Incline Dumbbell Curl",
    "kind": "strength",
+   "pattern": "curl",
    "primary": [
     "biceps"
    ],
@@ -3447,6 +3550,7 @@
    "id": "incline-dumbbell-fly",
    "name": "Incline Dumbbell Fly",
    "kind": "strength",
+   "pattern": "chest_fly",
    "primary": [
     "chest"
    ],
@@ -3480,6 +3584,7 @@
    "id": "incline-dumbbell-press",
    "name": "Incline Dumbbell Press",
    "kind": "strength",
+   "pattern": "horizontal_press",
    "primary": [
     "chest"
    ],
@@ -3515,6 +3620,7 @@
    "id": "incline-push-up",
    "name": "Incline Push-Up",
    "kind": "strength",
+   "pattern": "horizontal_press",
    "primary": [
     "chest"
    ],
@@ -3540,6 +3646,7 @@
    "id": "jackknife-sit-up",
    "name": "Jackknife Sit-Up",
    "kind": "strength",
+   "pattern": "core_flexion",
    "primary": [
     "core"
    ],
@@ -3563,6 +3670,7 @@
    "id": "jm-press",
    "name": "JM Press",
    "kind": "strength",
+   "pattern": "triceps_press",
    "primary": [
     "triceps"
    ],
@@ -3595,6 +3703,7 @@
    "id": "jump-squat",
    "name": "Jump Squat",
    "kind": "cardio",
+   "pattern": "squat",
    "primary": [
     "quads"
    ],
@@ -3624,6 +3733,7 @@
    "id": "jumping-jack",
    "name": "Jumping Jack",
    "kind": "cardio",
+   "pattern": "cardio",
    "primary": [
     "quads",
     "shoulders"
@@ -3649,6 +3759,7 @@
    "id": "jumping-lunge",
    "name": "Jumping Lunge",
    "kind": "cardio",
+   "pattern": "lunge",
    "primary": [
     "quads"
    ],
@@ -3677,6 +3788,7 @@
    "id": "kettlebell-arnold-press",
    "name": "Kettlebell Arnold Press",
    "kind": "strength",
+   "pattern": "vertical_press",
    "primary": [
     "shoulders"
    ],
@@ -3705,6 +3817,7 @@
    "id": "kettlebell-figure-8",
    "name": "Kettlebell Figure 8",
    "kind": "strength",
+   "pattern": "core_rotation",
    "primary": [
     "core"
    ],
@@ -3733,6 +3846,7 @@
    "id": "kettlebell-goblet-reverse-lunge",
    "name": "Kettlebell Goblet Reverse Lunge",
    "kind": "strength",
+   "pattern": "lunge",
    "primary": [
     "quads",
     "glutes"
@@ -3763,6 +3877,7 @@
    "id": "kettlebell-halo",
    "name": "Kettlebell Halo",
    "kind": "strength",
+   "pattern": "shoulder_raise",
    "primary": [
     "shoulders"
    ],
@@ -3795,6 +3910,7 @@
    "id": "kettlebell-overhead-triceps-extension",
    "name": "Kettlebell Overhead Triceps Extension",
    "kind": "strength",
+   "pattern": "triceps_extension",
    "primary": [
     "triceps"
    ],
@@ -3826,6 +3942,7 @@
    "id": "kettlebell-pass-between-the-legs",
    "name": "Kettlebell Pass Between The Legs",
    "kind": "strength",
+   "pattern": "core_rotation",
    "primary": [
     "core"
    ],
@@ -3855,6 +3972,7 @@
    "id": "kettlebell-pirate-ships",
    "name": "Kettlebell Pirate Ships",
    "kind": "strength",
+   "pattern": "core_rotation",
    "primary": [
     "shoulders"
    ],
@@ -3884,6 +4002,7 @@
    "id": "kettlebell-pistol-squat",
    "name": "Kettlebell Pistol Squat",
    "kind": "strength",
+   "pattern": "squat",
    "primary": [
     "quads"
    ],
@@ -3899,6 +4018,10 @@
     ]
    ],
    "measure": "weight_reps",
+   "reps": [
+    5,
+    8
+   ],
    "mechanic": "compound",
    "level": "expert",
    "perSide": true,
@@ -3916,6 +4039,7 @@
    "id": "kettlebell-sumo-high-pull",
    "name": "Kettlebell Sumo High Pull",
    "kind": "strength",
+   "pattern": "shrug",
    "primary": [
     "upper_back"
    ],
@@ -3947,6 +4071,7 @@
    "id": "kettlebell-swing",
    "name": "Kettlebell Swing",
    "kind": "strength",
+   "pattern": "hinge",
    "primary": [
     "glutes",
     "hamstrings"
@@ -3979,6 +4104,7 @@
    "id": "kettlebell-windmill",
    "name": "Kettlebell Windmill",
    "kind": "strength",
+   "pattern": "core_rotation",
    "primary": [
     "core"
    ],
@@ -4034,6 +4160,7 @@
    "id": "knee-tuck-jump",
    "name": "Knee Tuck Jump",
    "kind": "cardio",
+   "pattern": "core_flexion",
    "primary": [
     "quads"
    ],
@@ -4125,6 +4252,7 @@
    "id": "lateral-bound",
    "name": "Lateral Bound",
    "kind": "cardio",
+   "pattern": "cardio",
    "primary": [
     "glutes",
     "quads"
@@ -4227,6 +4355,7 @@
    "id": "lying-dumbbell-triceps-extension",
    "name": "Lying Dumbbell Triceps Extension",
    "kind": "strength",
+   "pattern": "triceps_extension",
    "primary": [
     "triceps"
    ],
@@ -4324,6 +4453,7 @@
    "id": "monster-walk",
    "name": "Monster Walk",
    "kind": "strength",
+   "pattern": "glute_isolation",
    "primary": [
     "glutes"
    ],
@@ -4352,6 +4482,7 @@
    "id": "mountain-climber",
    "name": "Mountain Climber",
    "kind": "cardio",
+   "pattern": "core_flexion",
    "primary": [
     "core"
    ],
@@ -4376,6 +4507,7 @@
    "id": "oblique-crunch",
    "name": "Oblique Crunch",
    "kind": "strength",
+   "pattern": "core_flexion",
    "primary": [
     "core"
    ],
@@ -4400,6 +4532,7 @@
    "id": "one-arm-dumbbell-bench-press",
    "name": "One-Arm Dumbbell Bench Press",
    "kind": "strength",
+   "pattern": "horizontal_press",
    "primary": [
     "chest"
    ],
@@ -4434,6 +4567,7 @@
    "id": "one-arm-dumbbell-row",
    "name": "One-Arm Dumbbell Row",
    "kind": "strength",
+   "pattern": "row",
    "primary": [
     "upper_back"
    ],
@@ -4468,6 +4602,7 @@
    "id": "one-arm-kettlebell-clean",
    "name": "One-Arm Kettlebell Clean",
    "kind": "strength",
+   "pattern": "olympic",
    "primary": [
     "hamstrings",
     "glutes"
@@ -4499,6 +4634,7 @@
    "id": "one-arm-kettlebell-clean-and-jerk",
    "name": "One-Arm Kettlebell Clean and Jerk",
    "kind": "strength",
+   "pattern": "olympic",
    "primary": [
     "shoulders"
    ],
@@ -4528,6 +4664,7 @@
    "id": "one-arm-kettlebell-floor-press",
    "name": "One-Arm Kettlebell Floor Press",
    "kind": "strength",
+   "pattern": "horizontal_press",
    "primary": [
     "chest"
    ],
@@ -4556,6 +4693,7 @@
    "id": "one-arm-kettlebell-push-press",
    "name": "One-Arm Kettlebell Push Press",
    "kind": "strength",
+   "pattern": "vertical_press",
    "primary": [
     "shoulders"
    ],
@@ -4586,6 +4724,7 @@
    "id": "one-arm-kettlebell-row",
    "name": "One-Arm Kettlebell Row",
    "kind": "strength",
+   "pattern": "row",
    "primary": [
     "upper_back"
    ],
@@ -4613,6 +4752,7 @@
    "id": "one-arm-kettlebell-snatch",
    "name": "One-Arm Kettlebell Snatch",
    "kind": "strength",
+   "pattern": "olympic",
    "primary": [
     "shoulders"
    ],
@@ -4646,6 +4786,7 @@
    "id": "one-arm-kettlebell-swing",
    "name": "One-Arm Kettlebell Swing",
    "kind": "strength",
+   "pattern": "hinge",
    "primary": [
     "glutes",
     "hamstrings"
@@ -4677,6 +4818,7 @@
    "id": "overhead-barbell-triceps-extension",
    "name": "Overhead Barbell Triceps Extension",
    "kind": "strength",
+   "pattern": "triceps_extension",
    "primary": [
     "triceps"
    ],
@@ -4707,6 +4849,7 @@
    "id": "overhead-dumbbell-triceps-extension",
    "name": "Overhead Dumbbell Triceps Extension",
    "kind": "strength",
+   "pattern": "triceps_extension",
    "primary": [
     "triceps"
    ],
@@ -4781,6 +4924,7 @@
    "id": "plank",
    "name": "Plank",
    "kind": "strength",
+   "pattern": "core_stability",
    "primary": [
     "core"
    ],
@@ -4802,6 +4946,7 @@
    "id": "plate-front-raise",
    "name": "Plate Front Raise",
    "kind": "strength",
+   "pattern": "shoulder_raise",
    "primary": [
     "shoulders"
    ],
@@ -4829,6 +4974,7 @@
    "id": "plate-russian-twist",
    "name": "Plate Russian Twist",
    "kind": "strength",
+   "pattern": "core_rotation",
    "primary": [
     "core"
    ],
@@ -4857,6 +5003,7 @@
    "id": "plyo-push-up",
    "name": "Plyo Push-Up",
    "kind": "strength",
+   "pattern": "horizontal_press",
    "primary": [
     "chest"
    ],
@@ -4885,6 +5032,7 @@
    "id": "power-clean",
    "name": "Power Clean",
    "kind": "strength",
+   "pattern": "olympic",
    "primary": [
     "hamstrings",
     "glutes"
@@ -4937,6 +5085,7 @@
    "id": "power-snatch",
    "name": "Power Snatch",
    "kind": "strength",
+   "pattern": "olympic",
    "primary": [
     "hamstrings",
     "glutes"
@@ -4970,6 +5119,7 @@
    "id": "prone-incline-dumbbell-curl",
    "name": "Prone Incline Dumbbell Curl",
    "kind": "strength",
+   "pattern": "curl",
    "primary": [
     "biceps"
    ],
@@ -5001,6 +5151,7 @@
    "id": "pull-up",
    "name": "Pull-Up",
    "kind": "strength",
+   "pattern": "vertical_pull",
    "primary": [
     "lats"
    ],
@@ -5032,6 +5183,7 @@
    "id": "push-up",
    "name": "Push-Up",
    "kind": "strength",
+   "pattern": "horizontal_press",
    "primary": [
     "chest"
    ],
@@ -5058,6 +5210,7 @@
    "id": "push-up-to-side-plank",
    "name": "Push-Up to Side Plank",
    "kind": "strength",
+   "pattern": "horizontal_press",
    "primary": [
     "chest"
    ],
@@ -5086,6 +5239,7 @@
    "id": "reverse-barbell-curl",
    "name": "Reverse Barbell Curl",
    "kind": "strength",
+   "pattern": "curl",
    "primary": [
     "biceps"
    ],
@@ -5115,6 +5269,7 @@
    "id": "reverse-crunch",
    "name": "Reverse Crunch",
    "kind": "strength",
+   "pattern": "core_flexion",
    "primary": [
     "core"
    ],
@@ -5139,6 +5294,7 @@
    "id": "reverse-grip-barbell-row",
    "name": "Reverse-Grip Barbell Row",
    "kind": "strength",
+   "pattern": "row",
    "primary": [
     "upper_back"
    ],
@@ -5195,6 +5351,7 @@
    "id": "russian-twist",
    "name": "Russian Twist",
    "kind": "strength",
+   "pattern": "core_rotation",
    "primary": [
     "core"
    ],
@@ -5219,6 +5376,7 @@
    "id": "scapular-pull-up",
    "name": "Scapular Pull-Up",
    "kind": "strength",
+   "pattern": "upper_back_isolation",
    "primary": [
     "upper_back",
     "lats"
@@ -5271,6 +5429,7 @@
    "id": "seated-bent-over-rear-delt-raise",
    "name": "Seated Bent-Over Rear Delt Raise",
    "kind": "strength",
+   "pattern": "upper_back_isolation",
    "primary": [
     "shoulders",
     "upper_back"
@@ -5350,6 +5509,7 @@
    "id": "seated-one-leg-dumbbell-calf-raise",
    "name": "Seated One-Leg Dumbbell Calf Raise",
    "kind": "strength",
+   "pattern": "calf_raise",
    "primary": [
     "calves"
    ],
@@ -5404,6 +5564,7 @@
    "id": "shadow-boxing",
    "name": "Shadow Boxing",
    "kind": "cardio",
+   "pattern": "cardio",
    "primary": [
     "shoulders"
    ],
@@ -5497,6 +5658,7 @@
    "id": "side-plank",
    "name": "Side Plank",
    "kind": "strength",
+   "pattern": "core_stability",
    "primary": [
     "core"
    ],
@@ -5564,6 +5726,7 @@
    "id": "side-to-side-chin-up",
    "name": "Side-to-Side Chin-Up",
    "kind": "strength",
+   "pattern": "vertical_pull",
    "primary": [
     "lats"
    ],
@@ -5599,6 +5762,7 @@
    "id": "single-leg-glute-bridge",
    "name": "Single Leg Glute Bridge",
    "kind": "strength",
+   "pattern": "bridge",
    "primary": [
     "glutes"
    ],
@@ -5624,6 +5788,7 @@
    "id": "single-arm-push-up",
    "name": "Single-Arm Push-Up",
    "kind": "strength",
+   "pattern": "horizontal_press",
    "primary": [
     "chest"
    ],
@@ -5633,6 +5798,10 @@
    ],
    "equipment": [],
    "measure": "reps",
+   "reps": [
+    5,
+    8
+   ],
    "mechanic": "compound",
    "level": "intermediate",
    "perSide": true,
@@ -5650,6 +5819,7 @@
    "id": "single-leg-kettlebell-deadlift",
    "name": "Single-Leg Kettlebell Deadlift",
    "kind": "strength",
+   "pattern": "hinge",
    "primary": [
     "hamstrings"
    ],
@@ -5703,6 +5873,7 @@
    "id": "spider-crawl",
    "name": "Spider Crawl",
    "kind": "strength",
+   "pattern": "core_flexion",
    "primary": [
     "core"
    ],
@@ -5729,6 +5900,7 @@
    "id": "standing-barbell-calf-raise",
    "name": "Standing Barbell Calf Raise",
    "kind": "strength",
+   "pattern": "calf_raise",
    "primary": [
     "calves"
    ],
@@ -5807,6 +5979,7 @@
    "id": "standing-dumbbell-calf-raise",
    "name": "Standing Dumbbell Calf Raise",
    "kind": "strength",
+   "pattern": "calf_raise",
    "primary": [
     "calves"
    ],
@@ -5834,6 +6007,7 @@
    "id": "standing-dumbbell-shoulder-press",
    "name": "Standing Dumbbell Shoulder Press",
    "kind": "strength",
+   "pattern": "vertical_press",
    "primary": [
     "shoulders"
    ],
@@ -5935,6 +6109,7 @@
    "id": "star-jump",
    "name": "Star Jump",
    "kind": "cardio",
+   "pattern": "cardio",
    "primary": [
     "quads"
    ],
@@ -5962,6 +6137,7 @@
    "id": "straight-arm-dumbbell-pullover",
    "name": "Straight-Arm Dumbbell Pullover",
    "kind": "strength",
+   "pattern": "pullover",
    "primary": [
     "chest"
    ],
@@ -5995,6 +6171,7 @@
    "id": "sumo-deadlift",
    "name": "Sumo Deadlift",
    "kind": "strength",
+   "pattern": "hinge",
    "primary": [
     "hamstrings",
     "glutes"
@@ -6027,6 +6204,7 @@
    "id": "sumo-squat",
    "name": "Sumo Squat",
    "kind": "strength",
+   "pattern": "squat",
    "primary": [
     "quads",
     "adductors"
@@ -6061,6 +6239,7 @@
    "id": "superman",
    "name": "Superman",
    "kind": "strength",
+   "pattern": "back_extension",
    "primary": [
     "lower_back"
    ],
@@ -6112,6 +6291,7 @@
    "id": "suspension-assisted-pistol-squat",
    "name": "Suspension Assisted Pistol Squat",
    "kind": "strength",
+   "pattern": "squat",
    "primary": [
     "quads"
    ],
@@ -6125,6 +6305,10 @@
     ]
    ],
    "measure": "reps",
+   "reps": [
+    6,
+    10
+   ],
    "mechanic": "compound",
    "level": "intermediate",
    "perSide": true,
@@ -6142,6 +6326,7 @@
    "id": "suspension-biceps-curl",
    "name": "Suspension Biceps Curl",
    "kind": "strength",
+   "pattern": "curl",
    "primary": [
     "biceps"
    ],
@@ -6171,6 +6356,7 @@
    "id": "suspension-chest-fly",
    "name": "Suspension Chest Fly",
    "kind": "strength",
+   "pattern": "chest_fly",
    "primary": [
     "chest"
    ],
@@ -6200,6 +6386,7 @@
    "id": "suspension-face-pull",
    "name": "Suspension Face Pull",
    "kind": "strength",
+   "pattern": "upper_back_isolation",
    "primary": [
     "upper_back",
     "shoulders"
@@ -6228,6 +6415,7 @@
    "id": "suspension-fallout",
    "name": "Suspension Fallout",
    "kind": "strength",
+   "pattern": "core_stability",
    "primary": [
     "core"
    ],
@@ -6260,6 +6448,7 @@
    "id": "suspension-hamstring-curl",
    "name": "Suspension Hamstring Curl",
    "kind": "strength",
+   "pattern": "hamstring_curl",
    "primary": [
     "hamstrings"
    ],
@@ -6290,6 +6479,7 @@
    "id": "suspension-knee-tuck",
    "name": "Suspension Knee Tuck",
    "kind": "strength",
+   "pattern": "core_flexion",
    "primary": [
     "core"
    ],
@@ -6317,6 +6507,7 @@
    "id": "suspension-pike",
    "name": "Suspension Pike",
    "kind": "strength",
+   "pattern": "core_flexion",
    "primary": [
     "core"
    ],
@@ -6345,6 +6536,7 @@
    "id": "suspension-push-up",
    "name": "Suspension Push-Up",
    "kind": "strength",
+   "pattern": "horizontal_press",
    "primary": [
     "chest"
    ],
@@ -6375,6 +6567,7 @@
    "id": "suspension-row",
    "name": "Suspension Row",
    "kind": "strength",
+   "pattern": "row",
    "primary": [
     "upper_back"
    ],
@@ -6404,6 +6597,7 @@
    "id": "suspension-split-squat",
    "name": "Suspension Split Squat",
    "kind": "strength",
+   "pattern": "lunge",
    "primary": [
     "quads"
    ],
@@ -6436,6 +6630,7 @@
    "id": "suspension-triceps-extension",
    "name": "Suspension Triceps Extension",
    "kind": "strength",
+   "pattern": "triceps_extension",
    "primary": [
     "triceps"
    ],
@@ -6463,6 +6658,7 @@
    "id": "suspension-y-raise",
    "name": "Suspension Y-Raise",
    "kind": "strength",
+   "pattern": "upper_back_isolation",
    "primary": [
     "shoulders",
     "upper_back"
@@ -6491,6 +6687,7 @@
    "id": "svend-press-plates",
    "name": "Svend Press (Plates)",
    "kind": "strength",
+   "pattern": "horizontal_press",
    "primary": [
     "chest"
    ],
@@ -6522,6 +6719,7 @@
    "id": "tate-press",
    "name": "Tate Press",
    "kind": "strength",
+   "pattern": "triceps_press",
    "primary": [
     "triceps"
    ],
@@ -6627,6 +6825,7 @@
    "id": "turkish-get-up",
    "name": "Turkish Get-Up",
    "kind": "strength",
+   "pattern": "core_stability",
    "primary": [
     "shoulders"
    ],
@@ -6641,6 +6840,10 @@
     ]
    ],
    "measure": "weight_reps",
+   "reps": [
+    3,
+    5
+   ],
    "mechanic": "compound",
    "level": "intermediate",
    "perSide": true,
@@ -6720,6 +6923,7 @@
    "id": "wide-push-up",
    "name": "Wide Push-Up",
    "kind": "strength",
+   "pattern": "horizontal_press",
    "primary": [
     "chest"
    ],
@@ -6747,6 +6951,7 @@
    "id": "wide-grip-barbell-bench-press",
    "name": "Wide-Grip Barbell Bench Press",
    "kind": "strength",
+   "pattern": "horizontal_press",
    "primary": [
     "chest"
    ],
@@ -6826,6 +7031,7 @@
    "id": "zercher-squat",
    "name": "Zercher Squat",
    "kind": "strength",
+   "pattern": "squat",
    "primary": [
     "quads"
    ],
@@ -6860,6 +7066,7 @@
    "id": "zottman-curl",
    "name": "Zottman Curl",
    "kind": "strength",
+   "pattern": "curl",
    "primary": [
     "biceps"
    ],

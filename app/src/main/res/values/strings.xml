@@ -13,12 +13,14 @@
     <string name="action_increase">Add one</string>
     <string name="action_decrease">Remove one</string>
     <string name="action_remove">Remove</string>
+    <string name="action_swap">Swap for another exercise</string>
+    <string name="action_regenerate">Build another</string>
+    <string name="action_start_workout">Start workout</string>
 
     <!-- Exercise library -->
     <string name="library_title">Exercises</string>
     <string name="library_search">Search exercises</string>
     <string name="library_all_muscles">All muscles</string>
-    <string name="library_open_equipment">Your equipment</string>
     <plurals name="library_count">
         <item quantity="one">%d exercise</item>
         <item quantity="other">%d exercises</item>
@@ -83,9 +85,73 @@
     <!-- Joins alternative equipment, e.g. "Dumbbells or Kettlebell". -->
     <string name="equipment_or">%1$s or %2$s</string>
 
+    <!-- Home screen -->
+    <string name="home_title">New workout</string>
+    <string name="home_focus">What do you want to focus on?</string>
+    <string name="home_length">How long do you want to work out?</string>
+    <string name="home_length_note">Warm-up and cool-down come on top.</string>
+    <string name="home_format">What kind of workout?</string>
+    <string name="home_build">Build workout</string>
+    <string name="home_open_library">Exercises</string>
+    <string name="home_open_settings">Settings</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_equipment">Equipment</string>
+    <string name="settings_equipment_summary">Bar, plates, dumbbells, kettlebells and more</string>
+    <string name="settings_theme">Theme</string>
+    <string name="theme_orange">Orange</string>
+    <string name="theme_purple">Purple</string>
+    <string name="theme_green">Green</string>
+    <string name="theme_lime">Lime</string>
+    <string name="minutes">%d min</string>
+    <string name="action_shorter">5 minutes shorter</string>
+    <string name="action_longer">5 minutes longer</string>
+
+    <!-- Focuses -->
+    <string name="focus_chest">Chest</string>
+    <string name="focus_back">Back</string>
+    <string name="focus_shoulders">Shoulders</string>
+    <string name="focus_arms">Arms</string>
+    <string name="focus_legs">Legs</string>
+    <string name="focus_core">Core</string>
+    <string name="focus_upper">Upper body</string>
+    <string name="focus_lower">Lower body</string>
+    <string name="focus_full_body">Full body</string>
+
+    <!-- Formats -->
+    <string name="format_supersets">Supersets</string>
+    <string name="format_circuit">Circuit</string>
+    <string name="format_straight_sets">Straight sets</string>
+
+    <!-- Workout preview -->
+    <!-- e.g. "Chest · Supersets" -->
+    <string name="preview_title">%1$s · %2$s</string>
+    <string name="preview_summary">About %1$d min, plus %2$d min warm-up and %3$d min cool-down</string>
+    <string name="preview_building">Building your workout…</string>
+    <string name="preview_warmup">Warm-up</string>
+    <string name="preview_cooldown">Cool-down</string>
+    <!-- Superset A, Superset B… -->
+    <string name="preview_superset">Superset %s</string>
+    <string name="preview_circuit">Circuit %d</string>
+    <plurals name="preview_rounds">
+        <item quantity="one">%1$d round · rest %2$d s after it</item>
+        <item quantity="other">%1$d rounds · rest %2$d s after each round</item>
+    </plurals>
+    <string name="preview_rest_between_sets">Rest %d s between sets</string>
+    <string name="preview_nothing_to_swap">Nothing else fits here</string>
+    <string name="preview_empty">No exercises fit this focus with your equipment. Try switching on more equipment.</string>
+    <string name="preview_start_soon">Logging your sets comes in the next update.</string>
+    <!-- 3 × 8–10 -->
+    <string name="prescription_reps">%1$d × %2$d–%3$d</string>
+    <!-- 3 × 30–45 s -->
+    <string name="prescription_seconds">%1$d × %2$d–%3$d s</string>
+    <string name="each_side">%s each side</string>
+    <string name="seconds">%d s</string>
+
     <!-- Equipment screen -->
     <string name="equipment_title">Your equipment</string>
-    <string name="equipment_intro">Switch on everything you own. Workouts will only use this equipment. You can change it any time from the exercise list.</string>
+    <string name="equipment_intro">Switch on everything you own. Workouts will only use this equipment. You can change it any time from the home screen.</string>
     <string name="equipment_about_barbell">The bar and its weight plates</string>
     <string name="equipment_about_bench">A flat weight bench</string>
     <string name="equipment_about_incline_bench">The bench\'s back rest raises to an incline</string>

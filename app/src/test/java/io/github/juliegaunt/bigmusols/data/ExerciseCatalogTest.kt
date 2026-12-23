@@ -56,6 +56,23 @@ class ExerciseCatalogTest {
     }
 
     @Test
+    fun `strength and cardio exercises have a movement type, the rest don't`() {
+        exercises.forEach { e ->
+            val needsPattern = e.kind == ExerciseKind.STRENGTH || e.kind == ExerciseKind.CARDIO
+            assertEquals(e.id, needsPattern, e.pattern != null)
+        }
+    }
+
+    @Test
+    fun `rep overrides are a sensible range`() {
+        exercises.mapNotNull { e -> e.reps?.let { e to it } }.forEach { (e, reps) ->
+            assertEquals(e.id, 2, reps.size)
+            assertTrue(e.id, reps[0] in 1..reps[1])
+            assertTrue("${e.id} is timed, so reps don't apply", e.measure != Measure.TIME)
+        }
+    }
+
+    @Test
     fun `every muscle the workouts focus on has plenty of exercises`() {
         val strength = exercises.filter { it.kind == ExerciseKind.STRENGTH }
         val focusMuscles = Muscle.entries - setOf(Muscle.ADDUCTORS, Muscle.FOREARMS, Muscle.LOWER_BACK)

@@ -14,6 +14,8 @@ data class Exercise(
     val id: String,
     val name: String,
     val kind: ExerciseKind,
+    /** The kind of movement, for strength and cardio exercises; null for warm-up moves, stretches and yoga. */
+    val pattern: MovementPattern? = null,
     /** The muscles the exercise is mainly for. Never empty. */
     val primary: List<Muscle>,
     /** Muscles that also work, but less. Never repeats one from [primary]. */
@@ -24,6 +26,8 @@ data class Exercise(
      */
     val equipment: List<List<Equipment>> = emptyList(),
     val measure: Measure,
+    /** Reps per set, as [min, max], where the usual ranges don't suit (a Turkish get-up, a pistol squat). */
+    val reps: List<Int>? = null,
     val mechanic: Mechanic? = null,
     val level: Level,
     /** Done one side at a time (one arm or one leg), so each set is done twice. */
@@ -37,6 +41,9 @@ data class Exercise(
     val source: String? = null,
 ) {
     val isBodyweight: Boolean get() = equipment.isEmpty()
+
+    /** Can only be done with the barbell (every option needs it). There is one bar to share. */
+    val needsBarbell: Boolean get() = equipment.isNotEmpty() && equipment.all { Equipment.BARBELL in it }
 
     /** Whether someone who owns [owned] can do this exercise. */
     fun canDoWith(owned: Set<Equipment>): Boolean = equipment.isEmpty() || equipment.any { owned.containsAll(it) }
@@ -55,6 +62,43 @@ enum class ExerciseKind {
 
     /** Yoga poses, for the cool-down. */
     @SerialName("yoga") YOGA,
+}
+
+/**
+ * The kind of movement. Workouts use it for variety (not two near-identical exercises) and to
+ * pair exercises in supersets (a press with a row, legs with core).
+ */
+@Serializable
+enum class MovementPattern(val region: Region) {
+    @SerialName("horizontal_press") HORIZONTAL_PRESS(Region.PUSH),
+    @SerialName("vertical_press") VERTICAL_PRESS(Region.PUSH),
+    @SerialName("chest_fly") CHEST_FLY(Region.PUSH),
+    @SerialName("shoulder_raise") SHOULDER_RAISE(Region.PUSH),
+    @SerialName("triceps_press") TRICEPS_PRESS(Region.PUSH),
+    @SerialName("triceps_extension") TRICEPS_EXTENSION(Region.PUSH),
+    @SerialName("row") ROW(Region.PULL),
+    @SerialName("vertical_pull") VERTICAL_PULL(Region.PULL),
+    @SerialName("upper_back_isolation") UPPER_BACK_ISOLATION(Region.PULL),
+    @SerialName("shrug") SHRUG(Region.PULL),
+    @SerialName("pullover") PULLOVER(Region.PULL),
+    @SerialName("curl") CURL(Region.PULL),
+    @SerialName("wrist") WRIST(Region.PULL),
+    @SerialName("squat") SQUAT(Region.LOWER),
+    @SerialName("lunge") LUNGE(Region.LOWER),
+    @SerialName("hinge") HINGE(Region.LOWER),
+    @SerialName("bridge") BRIDGE(Region.LOWER),
+    @SerialName("calf_raise") CALF_RAISE(Region.LOWER),
+    @SerialName("glute_isolation") GLUTE_ISOLATION(Region.LOWER),
+    @SerialName("hamstring_curl") HAMSTRING_CURL(Region.LOWER),
+    @SerialName("olympic") OLYMPIC(Region.LOWER),
+    @SerialName("core_flexion") CORE_FLEXION(Region.CORE),
+    @SerialName("core_rotation") CORE_ROTATION(Region.CORE),
+    @SerialName("core_stability") CORE_STABILITY(Region.CORE),
+    @SerialName("back_extension") BACK_EXTENSION(Region.CORE),
+    @SerialName("cardio") CARDIO(Region.CARDIO),
+    ;
+
+    enum class Region { PUSH, PULL, LOWER, CORE, CARDIO }
 }
 
 /** What gets logged for each set. */

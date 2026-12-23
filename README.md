@@ -11,12 +11,13 @@ A personal strength-training app for Android that builds a fresh workout every t
 Done:
 
 - Exercise library (about 250 exercises: strength, cardio, warm-up moves, stretches and yoga), with search and filters by type and muscle
-- Your equipment: what you own, down to the bar weight, plates and kettlebells. It opens on first launch, starting from the author's home gym, so change it to match yours
+- Your equipment: what you own, down to the bar weight, plates and kettlebells. It opens on first launch, starting from the author's home gym, so change it to match yours. Later it lives in Settings
+- Workouts built on demand: pick a focus (Chest, Back, Shoulders, Arms, Legs, Core, Upper, Lower or Full Body), a length (30 minutes by default) and a format (supersets, circuit or straight sets). Swap any exercise, or build another
+- A warm-up before, and three stretches or yoga poses after
+- A black theme with your choice of highlight: orange, purple, green or lime
 
 Planned:
 
-- Workouts built on demand: pick a focus (Chest, Back, Shoulders, Arms, Legs, Core, Upper, Lower or Full Body) and a length (30 minutes by default), as supersets, circuits or straight sets
-- A warm-up before, and one to three stretches or yoga poses after
 - Weight and reps for every set; when an exercise comes up again, you see what you lifted last time
 - A plate helper that tells you which plates to load
 - HIIT mode (40 seconds on, 20 off)

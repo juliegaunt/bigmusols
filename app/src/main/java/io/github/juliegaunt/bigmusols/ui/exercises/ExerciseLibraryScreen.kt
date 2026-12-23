@@ -14,7 +14,7 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Clear
 import androidx.compose.material.icons.filled.Search
-import androidx.compose.material.icons.filled.Settings
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.HorizontalDivider
@@ -45,7 +45,7 @@ import io.github.juliegaunt.bigmusols.data.catalog.Muscle
 @Composable
 fun ExerciseLibraryScreen(
     onOpenExercise: (String) -> Unit,
-    onOpenEquipment: () -> Unit,
+    onBack: () -> Unit,
     viewModel: ExerciseLibraryViewModel = viewModel(factory = ExerciseLibraryViewModel.Factory),
 ) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
@@ -66,9 +66,9 @@ fun ExerciseLibraryScreen(
                         }
                     }
                 },
-                actions = {
-                    IconButton(onClick = onOpenEquipment) {
-                        Icon(Icons.Default.Settings, contentDescription = stringResource(R.string.library_open_equipment))
+                navigationIcon = {
+                    IconButton(onClick = onBack) {
+                        Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = stringResource(R.string.action_back))
                     }
                 },
             )
